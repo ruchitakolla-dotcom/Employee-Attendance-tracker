@@ -1,0 +1,13 @@
+EmployeeID,Name,Date,CheckIn,CheckOut,HoursWorked,StressLevel,Late,Overtime
+E001,Taruni,2025-11-26,09:20,18:30,9.17,Normal,Yes,Yes
+E002,Rahul,2025-11-26,08:55,17:10,8.25,Normal,No,Yes
+E003,Anjali,2025-11-26,09:30,18:45,9.25,Stressed,Yes,Yes
+E004,Kavita,2025-11-26,09:05,17:50,8.75,Tired,No,Yes
+E005,Manish,2025-11-26,09:40,19:00,9.33,Normal,Yes,Yes
+E006,Shruti,2025-11-26,08:50,17:05,8.25,Normal,No,Yes
+E007,Ramesh,2025-11-26,09:25,18:40,9.25,Tired,Yes,Yes
+E008,Deepa,2025-11-26,09:15,18:20,9.08,Stressed,No,Yes
+E009,Pranav,2025-11-26,08:45,17:00,8.25,Normal,No,Yes
+E010,Meera,2025-11-26,09:35,18:50,9.25,Tired,Yes,Yes
+E001,Rahul,2025-11-27,05:47,06:46,0.98,Tired,No,No
+E002,Anjali,2025-11-27,06:43,,,Tired,No,
